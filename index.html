@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+<style>
+  * {
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('backimg.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container {
+  padding: 50px;
+  background-color: rgb(189 210 207 / 50%);
+  width: 50%;
+  border-radius: 10px;
+  
+}
+
+.box {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.hidden-input {
+  display: none;
+}
+
+.input-box {
+  width: 50%;
+  display: inline-block;
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.add-btn {
+  width: 30%;
+  border-radius: 10px;
+  background-color: rgb(134, 203, 238);
+  border-color: rgb(134, 203, 238);
+}
+
+.todo-container {
+  display: none;
+}
+
+.todo-item {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.todo-text {
+  width: 50%;
+  display: inline-block;
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  width: 20%;
+  border-radius: 10px;
+  color: white;
+  border-color: white;
+}
+
+.edit-btn {
+  background-color: green;
+  border-color: green;
+}
+
+.delete-btn {
+  background-color: red;
+  border-color: red;
+}
+
+h2{
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>To Do list</h2>
+  <div class="box">
+    <input type="text" class="hidden-input">
+    
+    <span class="input-box" contenteditable="true">
+      Write Here
+    </span>
+    
+    <button class="add-btn">Add</button>
+  </div>
+
+  <div class="todo-container"></div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
